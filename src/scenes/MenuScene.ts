@@ -1,5 +1,18 @@
 import Phaser from 'phaser';
 
+// 全局难度配置
+let _pacmanDifficulty: 'EASY' | 'NORMAL' | 'HARD' = 'NORMAL';
+
+export function getPacmanDifficulty(): 'EASY' | 'NORMAL' | 'HARD' {
+  return _pacmanDifficulty;
+}
+
+export function setPacmanDifficulty(diff: 'EASY' | 'NORMAL' | 'HARD'): void {
+  _pacmanDifficulty = diff;
+}
+
+export { _pacmanDifficulty as pacmanDifficulty };
+
 export class MenuScene extends Phaser.Scene {
   constructor() {
     super({ key: 'MenuScene' });
@@ -10,7 +23,7 @@ export class MenuScene extends Phaser.Scene {
     const height = this.cameras.main.height;
 
     // 标题
-    const title = this.add.text(width / 2, 100, '经典游戏合集', {
+    const title = this.add.text(width / 2, 80, '经典游戏合集', {
       font: '48px Arial',
       color: '#ffffff',
       fontStyle: 'bold',
@@ -21,8 +34,8 @@ export class MenuScene extends Phaser.Scene {
     const buttonConfig = {
       width: 250,
       height: 60,
-      startY: 200,
-      gap: 80,
+      startY: 180,
+      gap: 70,
     };
 
     const games = [
@@ -30,6 +43,7 @@ export class MenuScene extends Phaser.Scene {
       { key: 'TetrisScene', text: '🧱 俄罗斯方块', color: 0xff00ff },
       { key: 'Game2048Scene', text: '🔢 2048', color: 0xffa500 },
       { key: 'Match3Scene', text: '💎 三消游戏', color: 0x00ffff },
+      { key: 'PacmanDifficultyScene', text: '👻 吃豆人', color: 0xffff00 },
     ];
 
     // 创建游戏按钮

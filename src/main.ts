@@ -5,6 +5,8 @@ import { SnakeScene } from './scenes/SnakeScene';
 import { TetrisScene } from './scenes/TetrisScene';
 import { Game2048Scene } from './scenes/Game2048Scene';
 import { Match3Scene } from './scenes/Match3Scene';
+import { PacmanScene } from './scenes/PacmanScene';
+import { PacmanDifficultyScene } from './scenes/PacmanDifficultyScene';
 
 const config: Phaser.Types.Core.GameConfig = {
   type: Phaser.CANVAS,
@@ -19,6 +21,8 @@ const config: Phaser.Types.Core.GameConfig = {
     TetrisScene,
     Game2048Scene,
     Match3Scene,
+    PacmanDifficultyScene,
+    PacmanScene,
   ],
   scale: {
     mode: Phaser.Scale.FIT,

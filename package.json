@@ -1,0 +1,22 @@
+{
+  "name": "toys",
+  "version": "1.0.0",
+  "description": "经典游戏合集 - 俄罗斯方块、贪吃蛇、2048、三消",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["games", "phaser", "tetris", "snake", "2048", "match3"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "phaser": "^3.88.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2"
+  }
+}
